@@ -1,0 +1,80 @@
+What will the following commands do? 
+ 
+ echo "Hello, World!" 
+- echo command will print Hello, World!
+ 
+ name="Productive"  
+- in this command we are assigning the string to the variable 'name'
+  we can print the name with user unput 
+  enter the name =
+  
+ touch file.txt  
+ - creating new text file with name file.txt
+	ex- touch file.txt
+
+ ls -a  
+-  this command will show all directory as well as all the files also all shell files
+ex-	cdac@Himanshu:~$ ls -a
+.              .cache       .sudo_as_admin_successful  data.txt  dir5        firstf.txt   s10.sh  s15.sh  s6.sh
+..             .landscape   .viminfo                   day3.txt  file.txt    fruit.txt    s11.sh  s16.sh  s7.sh
+.bash_history  .lesshst     LinuxAssignment            dir12     file1.txt   g1.txt       s12.sh  s3.sh   s8.sh
+.bash_logout   .motd_shown  aaa.txt                    dir123    file11.txt  input.txt    s13.sh  s4.sh   s9.sh
+.bashrc        .profile     cdac                       dir4      file2.txt   numbers.txt  s14.sh  s5.sh
+	
+ rm file.txt  
+- this command will remove the file
+ 
+ cp file1.txt file2.txt  
+- cp command will copy the data of file1.txt to file2.txt
+
+ mv file.txt /path/to/directory/ 
+ - mv move command will move the file to given path and to the directory
+ 
+ chmod 755 script.sh
+- this command will give the permission to file like 7-111 rwx 5- 101 r and x  this will change the permission n of the .sh file
+
+  
+ grep "pattern" file.txt  
+
+
+ kill PID 
+- this kill command will terminate the process id 
+   	ex kill -9 567
+ mkdir mydir && cd mydir && touch file.txt && echo "Hello, World!" > file.txt && cat file.txt  
+-  mkdir = to make a directory 
+-  mydir = this will make new directory to mydir
+-  cd mydir = this will change directory
+- touch file.txt this will create new file in mydir
+-    echo "Hello, World!" > file.txt && cat file.txt   = in  this will print the  Hello.world! to the file.txt and it show the file using other one
+ ls -l | grep ".txt"  
+-  ls -l | grep ".txt" = this command will show you the permission and also i will print the .txt file
+-rw-r--r-- 1 cdac cdac    0 Aug 18 11:31 aaa.txt
+-rw-r--r-- 1 cdac cdac  280 Aug 19 10:37 data.txt
+-rwxr-xr-x 1 cdac cdac   32 Aug 20 09:43 day3.txt
+-rw-r--r-- 1 cdac cdac 1745 Aug 20 16:40 file.txt
+-rw-r--r-- 1 cdac cdac   14 Aug 19 08:57 file1.txt 
+- 	
+ cat file1.txt file2.txt | sort | uniq  
+ - this will show the both file data and also this will sort the file and also it will remove duplicate file
+ ls -l | grep "^d" 
+:~$ ls -l | grep "^d"
+drwxr-xr-x 2 cdac cdac 4096 Aug 20 02:19 LinuxAssignment
+drwxr-xr-x 8 cdac cdac 4096 Aug 19 09:59 cdac
+drwxr-xr-x 2 cdac cdac 4096 Aug 18 11:29 dir12
+drwxr-xr-x 2 cdac cdac 4096 Aug 18 11:29 dir123
+drwxr-xr-x 2 cdac cdac 4096 Aug 19 02:11 dir4
+drwxr-xr-x 2 cdac cdac 4096 Aug 19 09:10 dir5
+ 
+ grep -r "pattern" /path/to/directory/  
+ 	- this command will search the pattern from the given path
+ cat file1.txt file2.txt | sort | uniq –d 
+ -  show the data of file1 and file2 as well it will sort or 
+ chmod 644 file.txt 
+ permission of the file 6-110 4 - 100 read write and read 
+ cp -r source_directory destination_directory 
+ copy and  reverse the order
+ find /path/to/search -name "*.txt" 
+- 
+ chmod u+x file.txt 
+
+ echo $PATH 
